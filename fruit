@@ -1,0 +1,32 @@
+#!/bin/bash
+
+# Validate argument count
+(( $# == 1 )) || {
+    echo "Usage: $0 <fruit>"
+    exit 1 
+}
+
+fruit=${1,,}
+
+# Validate argument value
+echo "*************************************"
+case "$fruit" in
+    apple)
+	echo -e "\n $fruit's are red.\n"
+	;;
+    banana)
+	echo -e "\n $fruit's are yellow.\n"
+	;;
+    kiwi)
+	echo -e "\n $fruit's are green.\n"
+        ;;
+
+    *)
+        echo "Unknown fruit: $fruit"
+        exit 1
+        ;;
+
+esac
+
+echo "*************************************"
+

@@ -1,0 +1,9 @@
+#!/bin/bash
+echo "Script name: $0"
+echo "First argument: $1"
+echo "Second arg: $2"
+echo "All arguments: $@"
+echo "Number of arguments: $#"
+echo "Exit code: $?"
+echo " current process id: $$"
+echo "The current user: $USER"
