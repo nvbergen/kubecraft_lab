@@ -1,0 +1,7 @@
+#!/bin/bash
+# this is a for loop that will process files in my directory that are in the given list. I wrote that the list is *.txt 
+for file in *.txt; do 
+    # Handling no matches
+    [[ -f "$file" ]] || echo "no files found as $file" && continue
+    echo "processing $file with exit status of $?"
+done

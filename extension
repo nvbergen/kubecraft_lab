@@ -1,0 +1,20 @@
+#!/bin/bash
+# practice functions
+# the script takes the first positional arg from the cli. 
+# I will set the incoming parameter with a variable named in_file,
+# I will print the value of the arg using parameter expansion and echo. 
+
+in_file=$1
+echo "the var passed to the script is: $in_file"
+
+# defining the function and the work it will do
+get_extension() {
+    local filename="$1" #set local variable named filename and give it the value of the first function argument.
+    echo "${filename##*.}" #using parameter expansion, and glob, remove longest part to the left of the '.'
+}
+
+# calling the function within the script using command substitution to capture the output and store the value(s) in a variable\ called ext
+ext=$(get_extension "$in_file") #capture the stdout of the function with $()
+
+# use echo to expand the stored value of the ext variable. This will print to the cli. 
+echo "$ext" #now expand the stored value to stdout. 
