@@ -1,0 +1,5 @@
+#!/bin/bash
+# guided project by KubeCraft
+echo "======================="
+echo "${GREETING:-Hello}, ${NAME:-World}!"
+echo "======================="
